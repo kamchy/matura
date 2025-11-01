@@ -1,9 +1,15 @@
 from datetime import datetime
-def main():
+def greet():
     print("Hello from matura!")
-    date = datetime.isoformat(datetime.now())
-    print(f'current date is {date}')
 
+def main():
+    greet()
+    
+    date = datetime.now()
+    formatted = format_datetime(date)
+    print(f'current date is {formatted}')
 
+def format_datetime(dt):
+    return dt.strftime("%Y-%m-%d %H:%M:%S")
 if __name__ == "__main__":
     main()
